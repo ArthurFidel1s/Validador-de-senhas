@@ -7,9 +7,6 @@ def validador_de_senhas(senha):
   carcteres_especiaias = '!@#$%¨&*)(_-=+/*\|.,:;][}{'
   numeros = '1234567890'
 
-  # como validar se tem 8 caracteres
-  # como validar se tem todas as exigencias
-  # any retona true se qualquer condiçao for atingida
   tem_maiuscula = any( letra in maiuscula for letra in senha)
   tem_minuscula = any( letra in minuscula for letra in senha)
   tem_caracteres = any( caracteres in carcteres_especiaias for caracteres in senha)
